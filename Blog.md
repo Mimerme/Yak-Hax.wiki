@@ -25,4 +25,10 @@ It appears that non "logged" events cannot be called when modified, however they
 Honestly these last 3 days have been killing me and I think I'm going to take a break and work on my other projects for a little bit rather than constantly stress my brain out, I'll do that once schools out ;)
 
 ###Day 4
-School has been out for awhile and aside from other projects I have decided to start with this one again. So far I can create "A" SALT value, however though I cannot create "THE" SALT value needed to make requests and such. I am still looking into the obfuscated code and will try my best to manually obfuscate it. 
+School has been out for awhile and aside from other projects I have decided to start with this one again. So far I can create "A" HASH value, however though I cannot create "THE" HASH value needed to make requests and such. I am still looking into the obfuscated code and will try my best to manually obfuscate it. 
+
+The has value appears to be generated from the application's signatures, so there is a small TODO list I must accomplish
+
+- Get the YikYak APK signature
+
+- Trace the last bits of the hash-ing method
