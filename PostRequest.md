@@ -1,0 +1,2 @@
+# Summary
+Both functions posts JSON body requests, however one accepts headers as an additional parameter. If you are interested in forking the repo the code should be commented, otherwise there should be no reason to use this class.
