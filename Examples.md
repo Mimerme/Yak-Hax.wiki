@@ -1,3 +1,5 @@
+Remember to set the lat, long, and such in YikYakProfile.java
+
 ### Fetching messages
 
 ```java
